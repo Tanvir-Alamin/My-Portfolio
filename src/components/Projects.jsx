@@ -6,6 +6,7 @@ import { useClickOutside } from '../hooks/useClickOutside';
 import battleEyeImg from '../assets/battleEye.png';
 import theBookHavenImg from '../assets/theBookHaven.png';
 import warmsPawsImg from '../assets/WarmsPaws.png';
+import asifImg from '../assets/portfolioWebsite.png';
 
 const projectsList = [
   {
@@ -46,6 +47,19 @@ const projectsList = [
     githubClient: 'https://github.com/Tanvir-Alamin/WarmPaws',
     githubServer: null,
     live: 'https://warm-paws-app.netlify.app',
+  },
+  {
+    title: 'Asif Ahmed Portfolio',
+    shortDetail: 'Premium Personal Portfolio Website.',
+    image: asifImg,
+    description: 'A modern and visually stunning personal portfolio built for a fellow developer. Features smooth Framer Motion animations, a responsive layout, and a focus on premium aesthetic design.',
+    keyCapabilities: ['Responsive Design', 'Framer Motion Animations', 'Modern UI/UX', 'Project Showcasing', 'Contact Integration'],
+    integratedTech: ['React', 'Tailwind CSS', 'Framer Motion', 'Lucide React'],
+    clientCore: 'Built with React and Vite for optimal performance and developer experience.',
+    serverLogic: 'Frontend-focused portfolio with static deployment on Netlify.',
+    githubClient: 'https://github.com/Tanvir-Alamin/Asif-Ahmed-Portfolio',
+    githubServer: null,
+    live: 'https://asif-ahmed.netlify.app/',
   },
 ];
 
