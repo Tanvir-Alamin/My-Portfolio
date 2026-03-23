@@ -60,9 +60,10 @@ To run this project locally, follow these steps:
 ---
 
 ## 📬 Connect with Me
-- **LinkedIn:** [Your LinkedIn URL]
-- **Email:** [Your Email Address]
-- **Portfolio:** [tanviralamin.netlify.app](https://tanviralamin.netlify.app/)
+- **LinkedIn:** [Md Alamin](https://www.linkedin.com/in/md-alamin-019b791b8/)
+- **Facebook:** [Tanvir Alamin](https://www.facebook.com/emptymind221/)
+- **Email:** [tanviralamin221@gmail.com](mailto:tanviralamin221@gmail.com)
+- **Portfolio:** [https://tanviralamin.netlify.app/](https://tanviralamin.netlify.app/)
 
 ---
 *Built with ❤️ by Tanvir Alamin*
