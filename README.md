@@ -60,10 +60,16 @@ To run this project locally, follow these steps:
 ---
 
 ## 📬 Connect with Me
+<<<<<<< HEAD
 - **LinkedIn:** [Md Alamin](https://www.linkedin.com/in/md-alamin-019b791b8/)
 - **Facebook:** [Tanvir Alamin](https://www.facebook.com/emptymind221/)
 - **Email:** [tanviralamin221@gmail.com](mailto:tanviralamin221@gmail.com)
 - **Portfolio:** [https://tanviralamin.netlify.app/](https://tanviralamin.netlify.app/)
+=======
+- **LinkedIn:** https://www.linkedin.com/in/md-alamin-019b791b8/
+- **Email:** tanviralamin221@gmail.com
+- **Portfolio:** [tanviralamin.netlify.app](https://tanviralamin.netlify.app/)
+>>>>>>> b38ab037eff7b92c12245f0d8be0d4f1d2a3a5ec
 
 ---
 *Built with ❤️ by Tanvir Alamin*
