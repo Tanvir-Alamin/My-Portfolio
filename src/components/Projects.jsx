@@ -49,7 +49,7 @@ const projectsList = [
     live: 'https://warm-paws-app.netlify.app',
   },
   {
-    title: 'Asif Ahmed Portfolio',
+    title: 'Author & Public Figure Portfolio Platform',
     shortDetail: 'Premium Personal Portfolio Website.',
     image: asifImg,
     description: 'A modern and visually stunning personal portfolio built for a fellow developer. Features smooth Framer Motion animations, a responsive layout, and a focus on premium aesthetic design.',
@@ -114,8 +114,8 @@ const Projects = () => {
               {/* Image Container with Hover Zoom */}
               <div className="h-48 relative overflow-hidden bg-muted/10 border-b border-border">
                 <div className="absolute inset-0 bg-primary/10 group-hover:bg-transparent transition-colors duration-500 z-10" />
-                <img 
-                  src={project.image} 
+                <img
+                  src={project.image}
                   alt={project.title}
                   className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
@@ -165,7 +165,7 @@ const Projects = () => {
               exit={{ opacity: 0 }}
               className="fixed inset-0 bg-background/80 backdrop-blur-md"
             />
-            
+
             <motion.div
               initial={{ opacity: 0, scale: 0.95, y: 20 }}
               animate={{ opacity: 1, scale: 1, y: 0 }}
@@ -176,13 +176,13 @@ const Projects = () => {
             >
               {/* Modal Left Side / Image */}
               <div className="relative w-full lg:w-2/5 h-48 sm:h-64 lg:h-full flex-shrink-0 bg-muted/10 border-b lg:border-b-0 lg:border-r border-border">
-                <img 
-                  src={selectedProject.image} 
+                <img
+                  src={selectedProject.image}
                   alt={selectedProject.title}
                   className="w-full h-full object-cover opacity-80"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-surface via-surface/80 to-transparent lg:bg-gradient-to-r" />
-                
+
                 <div className="absolute bottom-0 left-0 p-6 md:p-8 w-full">
                   <h3 className="text-3xl md:text-4xl font-bold font-heading text-foreground mb-2 drop-shadow-md">
                     {selectedProject.title}
@@ -203,99 +203,99 @@ const Projects = () => {
                 </button>
 
                 <div className="p-6 md:p-8 overflow-y-auto custom-scrollbar flex-1 mt-10 lg:mt-0">
-                
-                <div className="mb-8">
-                  <h4 className="text-sm font-bold uppercase tracking-widest text-muted mb-3">Project Overview</h4>
-                  <p className="text-foreground/80 leading-relaxed">
-                    {selectedProject.description}
-                  </p>
-                </div>
 
-                <div className="grid md:grid-cols-2 gap-8 mb-8">
-                  {/* Key Capabilities */}
-                  <div className="glass-card p-5 bg-background/50 border border-primary/10">
-                    <h4 className="flex items-center gap-2 font-bold text-foreground mb-4 font-heading">
-                      <Cpu size={18} className="text-primary" /> Key Capabilities
-                    </h4>
-                    <ul className="space-y-2">
-                      {selectedProject.keyCapabilities.map((item, i) => (
-                        <li key={i} className="flex items-center gap-2 text-sm text-muted">
-                          <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
-                          {item}
-                        </li>
-                      ))}
-                    </ul>
+                  <div className="mb-8">
+                    <h4 className="text-sm font-bold uppercase tracking-widest text-muted mb-3">Project Overview</h4>
+                    <p className="text-foreground/80 leading-relaxed">
+                      {selectedProject.description}
+                    </p>
                   </div>
 
-                  {/* Integrated Tech */}
-                  <div className="glass-card p-5 bg-background/50 border border-primary/10">
-                    <h4 className="flex items-center gap-2 font-bold text-foreground mb-4 font-heading">
-                      <Layers size={18} className="text-primary" /> Integrated Tech
-                    </h4>
-                    <div className="flex flex-wrap gap-2">
-                      {selectedProject.integratedTech.map((tech, i) => (
-                        <span key={i} className="text-xs font-semibold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">
-                          {tech}
-                        </span>
-                      ))}
+                  <div className="grid md:grid-cols-2 gap-8 mb-8">
+                    {/* Key Capabilities */}
+                    <div className="glass-card p-5 bg-background/50 border border-primary/10">
+                      <h4 className="flex items-center gap-2 font-bold text-foreground mb-4 font-heading">
+                        <Cpu size={18} className="text-primary" /> Key Capabilities
+                      </h4>
+                      <ul className="space-y-2">
+                        {selectedProject.keyCapabilities.map((item, i) => (
+                          <li key={i} className="flex items-center gap-2 text-sm text-muted">
+                            <span className="w-1.5 h-1.5 rounded-full bg-primary flex-shrink-0" />
+                            {item}
+                          </li>
+                        ))}
+                      </ul>
+                    </div>
+
+                    {/* Integrated Tech */}
+                    <div className="glass-card p-5 bg-background/50 border border-primary/10">
+                      <h4 className="flex items-center gap-2 font-bold text-foreground mb-4 font-heading">
+                        <Layers size={18} className="text-primary" /> Integrated Tech
+                      </h4>
+                      <div className="flex flex-wrap gap-2">
+                        {selectedProject.integratedTech.map((tech, i) => (
+                          <span key={i} className="text-xs font-semibold px-2.5 py-1 rounded-md bg-primary/10 text-primary border border-primary/20">
+                            {tech}
+                          </span>
+                        ))}
+                      </div>
                     </div>
                   </div>
-                </div>
 
-                <div className="grid md:grid-cols-2 gap-8">
-                  {/* Client Core */}
-                  <div>
-                    <h4 className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted mb-3">
-                      <Code size={16} /> Client Core
-                    </h4>
-                    <p className="text-sm text-foreground/70 leading-relaxed border-l-2 border-primary/40 pl-4 py-1">
-                      {selectedProject.clientCore}
-                    </p>
+                  <div className="grid md:grid-cols-2 gap-8">
+                    {/* Client Core */}
+                    <div>
+                      <h4 className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted mb-3">
+                        <Code size={16} /> Client Core
+                      </h4>
+                      <p className="text-sm text-foreground/70 leading-relaxed border-l-2 border-primary/40 pl-4 py-1">
+                        {selectedProject.clientCore}
+                      </p>
+                    </div>
+
+                    {/* Server Logic */}
+                    <div>
+                      <h4 className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted mb-3">
+                        <Server size={16} /> Server Logic
+                      </h4>
+                      <p className="text-sm text-foreground/70 leading-relaxed border-l-2 border-primary/40 pl-4 py-1">
+                        {selectedProject.serverLogic}
+                      </p>
+                    </div>
                   </div>
 
-                  {/* Server Logic */}
-                  <div>
-                    <h4 className="flex items-center gap-2 text-sm font-bold uppercase tracking-widest text-muted mb-3">
-                      <Server size={16} /> Server Logic
-                    </h4>
-                    <p className="text-sm text-foreground/70 leading-relaxed border-l-2 border-primary/40 pl-4 py-1">
-                      {selectedProject.serverLogic}
-                    </p>
-                  </div>
                 </div>
 
-              </div>
-
-              {/* Modal Footer */}
-              <div className="p-6 md:p-8 border-t border-border bg-surface-hover/30 flex justify-end gap-3 shrink-0 mt-auto flex-wrap">
-                {selectedProject.githubServer && (
+                {/* Modal Footer */}
+                <div className="p-6 md:p-8 border-t border-border bg-surface-hover/30 flex justify-end gap-3 shrink-0 mt-auto flex-wrap">
+                  {selectedProject.githubServer && (
+                    <a
+                      href={selectedProject.githubServer}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-foreground bg-background border border-border hover:border-primary hover:text-primary transition-all duration-300"
+                    >
+                      <Github size={16} /> Server Code
+                    </a>
+                  )}
                   <a
-                    href={selectedProject.githubServer}
+                    href={selectedProject.githubClient}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-foreground bg-background border border-border hover:border-primary hover:text-primary transition-all duration-300"
                   >
-                    <Github size={16} /> Server Code
+                    <Github size={16} /> {selectedProject.githubServer ? "Client Code" : "Source Code"}
                   </a>
-                )}
-                <a
-                  href={selectedProject.githubClient}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-foreground bg-background border border-border hover:border-primary hover:text-primary transition-all duration-300"
-                >
-                  <Github size={16} /> {selectedProject.githubServer ? "Client Code" : "Source Code"}
-                </a>
-                <a
-                  href={selectedProject.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-white bg-primary hover:shadow-[0_0_20px_rgba(var(--primary-color-rgb),0.5)] transition-all duration-300 hover:-translate-y-0.5"
-                >
-                  <ExternalLink size={16} /> Live Site
-                </a>
+                  <a
+                    href={selectedProject.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="flex items-center gap-2 px-5 py-2.5 rounded-xl font-bold text-sm text-white bg-primary hover:shadow-[0_0_20px_rgba(var(--primary-color-rgb),0.5)] transition-all duration-300 hover:-translate-y-0.5"
+                  >
+                    <ExternalLink size={16} /> Live Site
+                  </a>
+                </div>
               </div>
-            </div>
             </motion.div>
           </div>
         )}
