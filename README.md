@@ -1,16 +1,68 @@
-# React + Vite
+# 🌟 Tanvir Alamin | Personal Portfolio
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the repository of my personal portfolio website. This project showcases my journey as a **MERN Stack Developer**, my technical skills, and the digital solutions I’ve built with passion and precision.
 
-Currently, two official plugins are available:
+🚀 **Live Link:** [https://tanviralamin.netlify.app/](https://tanviralamin.netlify.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 👋 About Me
+I am a dedicated **Frontend & MERN Stack Developer** with a unique background in business operations and accounting. My transition into tech was driven by a deep curiosity for digital architectures and a commitment to building user-centric web experiences.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🛠️ **Experience:** .6 year in modern web development + 5 years in professional problem-solving.
+- 🎯 **Current Focus:** Crafting clean, functional, and impactful web applications.
+- 💼 **Professional Background:** Accounts Officer (Analytical thinking & Attention to detail).
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## ✨ Key Features
+- **Dynamic Hero Section:** Featuring a typewriter effect and interactive 3D-like animations.
+- **Secure Admin Dashboard:** A protected space to manage messages with session persistence and SweetAlert2 confirmations.
+- **Interactive Contact Form:** Fully integrated with Axios for seamless data submission.
+- **Visual Excellence:** Premium UI with Framer Motion animations and a sleek dark-themed aesthetic.
+- **Responsive Design:** Optimized for all screen sizes from mobile to ultra-wide desktops.
+
+---
+
+## 🛠️ Tech Stack
+| Category | Technologies |
+| :--- | :--- |
+| **Frontend** | React.js, Tailwind CSS, Framer Motion |
+| **Icons & UI** | Lucide React, SweetAlert2, Typewriter-effect |
+| **API Handling** | Axios |
+| **State & Auth** | React Context API, LocalStorage Persistence |
+| **Build Tool** | Vite |
+
+---
+
+## 🚀 Getting Started
+To run this project locally, follow these steps:
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Tanvir-Alamin/My-Portfolio.git
+   ```
+2. **Install dependencies:**
+   ```bash
+   npm install
+   ```
+3. **Setup Environment Variables:**
+   Create a `.env` file in the root directory and add:
+   ```env
+   VITE_API_URL=your_backend_url
+   VITE_ADMIN_PASS=your_admin_password
+   ```
+4. **Run the development server:**
+   ```bash
+   npm run dev
+   ```
+
+---
+
+## 📬 Connect with Me
+- **LinkedIn:** [Your LinkedIn URL]
+- **Email:** [Your Email Address]
+- **Portfolio:** [tanviralamin.netlify.app](https://tanviralamin.netlify.app/)
+
+---
+*Built with ❤️ by Tanvir Alamin*
