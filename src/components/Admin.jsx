@@ -32,7 +32,7 @@ const Admin = () => {
 
   const login = (e) => {
     e.preventDefault();
-    if (pass === "252646") {
+    if (pass === import.meta.env.VITE_ADMIN_PASS) {
       setIsAuth(true);
       localStorage.setItem("adminAuth", "true"); // 💾 Persistent login
     } else {
