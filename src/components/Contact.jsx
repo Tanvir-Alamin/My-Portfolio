@@ -25,14 +25,18 @@ const Contact = () => {
 
   const handleManualSubmit = async (data) => {
     try {
-      // 🚀 Sends the data using Axios to the URL from your .env
       const response = await axios.post(`${API}/contact`, data);
       
       if (response.status === 200 || response.status === 201) {
         console.log('✅ Successfully posted with Axios!');
+        return true;
       }
+      return false;
     } catch (err) {
-      console.error('❌ Axios Error:', err.response?.data || err.message);
+      const errorMsg = err.response?.data?.message || err.message;
+      console.error('❌ Axios Error:', errorMsg);
+      setError(errorMsg);
+      return false;
     }
   };
 
@@ -41,22 +45,20 @@ const Contact = () => {
     setLoading(true);
     setError('');
 
-    // Gathers all data including current date into a single variable
     const fullData = {
       ...form,
       date: new Date().toLocaleString()
     };
 
-    // Triggers the manual sending to the backend URL from .env
-    await handleManualSubmit(fullData);
+    const isSuccess = await handleManualSubmit(fullData);
 
-    // Simulate frontend success feedback
-    setTimeout(() => {
+    if (isSuccess) {
       setSubmitted(true);
       setForm({ name: '', email: '', subject: '', message: '' });
-      setLoading(false);
       setTimeout(() => setSubmitted(false), 5000);
-    }, 1000);
+    }
+    
+    setLoading(false);
   };
 
   const inputClass = `w-full bg-background/50 border border-border rounded-xl px-4 py-3 text-foreground placeholder:text-muted focus:outline-none transition-all duration-200`;
